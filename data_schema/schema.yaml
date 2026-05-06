@@ -1,0 +1,11 @@
+columns:
+  - Kyphosis: object
+  - Age: int64
+  - Number: int64
+  - Start: int64
+
+
+
+
+
+
